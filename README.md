@@ -154,7 +154,7 @@ npm run build
 - [API Contract](docs/api-contract.md) · [Postman Collection](docs/postman/DevFlow.postman_collection.json) · [REST Client (`api.http`)](api.http)
 - [Architecture](docs/architecture.md) · [ERD](docs/erd.md) · [ADRs](docs/adr/0001-modular-monolith.md)
 - [Performance & Benchmarks](docs/performance.md) · [Security](docs/security.md) · [Deployment](docs/deployment.md)
-- [Resume Bullets & Demo Script](docs/resume.md) · [Roadmap Progress](docs/roadmap-progress.md)
+- [Roadmap Progress](docs/roadmap-progress.md)
 
 ## License
 [MIT](LICENSE)

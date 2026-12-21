@@ -63,15 +63,19 @@ def test_websocket_auth_and_realtime_events(client: TestClient) -> None:
     ).json()
 
     # Bad token -> 4401
-    with pytest.raises(WebSocketDisconnect) as exc_bad:
-        with client.websocket_connect(f"/api/v1/ws/organizations/{org['id']}?token=invalid"):
-            pass
+    with (
+        pytest.raises(WebSocketDisconnect) as exc_bad,
+        client.websocket_connect(f"/api/v1/ws/organizations/{org['id']}?token=invalid"),
+    ):
+        pass
     assert exc_bad.value.code == 4401
 
     # Non-member -> 4403
-    with pytest.raises(WebSocketDisconnect) as exc_non:
-        with client.websocket_connect(f"/api/v1/ws/organizations/{org['id']}?token={t2}"):
-            pass
+    with (
+        pytest.raises(WebSocketDisconnect) as exc_non,
+        client.websocket_connect(f"/api/v1/ws/organizations/{org['id']}?token={t2}"),
+    ):
+        pass
     assert exc_non.value.code == 4403
 
     # Valid member connects, receives hello + presence.state, and receives task.created

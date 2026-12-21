@@ -54,7 +54,7 @@ Priority colours: urgent `#F43F5E`, high `#FB923C`, medium `#FACC15`, low `#38BD
 3. **Proof strip** — infinite marquee of stack badges (FastAPI, PostgreSQL, React, TypeScript, WebSockets, Redis, Docker, Playwright).
 4. **Bento features grid** — 6 tiles each with its own micro-animation on hover/in-view: realtime (two avatars + event pulses), permissions (role matrix ticks), analytics (sparkline draws), command palette (typing animation), activity feed (items slide in), keyboard-first (kbd keys depress).
 5. **"How it flows"** — 4 steps (Create workspace → Invite → Plan → Ship) with a scroll-linked progress line (`useScroll`, *not* scroll-jacking).
-6. **Engineering section** (recruiter-facing) — architecture diagram card + key facts (tenant isolation, optimistic UI with rollback, JWT rotation, constant-query board loading).
+6. **Engineering section** — architecture diagram card + key facts (tenant isolation, optimistic UI with rollback, JWT rotation, constant-query board loading).
 7. **CTA + footer** — "Try the live demo" logs in with the seeded demo account.
 
 ## 4. App screens
